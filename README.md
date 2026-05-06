@@ -1,7 +1,7 @@
 Nomes: 
 Matheus Pinto Silva;
 Pedro Bianchini Campos;
-Pedro Teixeira de Freitas;
+Pedro Teixeira de Freitas.
 
 Dataset Escolhido:
 O dataset escolhido foi sobre Pokémons, porém escolhemos somentes os que encontramos na 1° Geração dos jogos. 
