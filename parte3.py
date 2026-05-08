@@ -31,21 +31,23 @@ print(poke_filtro3.head())
 '''
 
 #B) Ordenação:
-
 '''
-#Ordenar os pokémons por "Defense" em ordem decrescente e mostrar as 10 primeiras linhas e 10 últimas linhas.
+
+#Ordenar os pokémons por "Defense" em ordem decrescente e mostrar as 10 primeiras linhas e 10 últimas linhas. 
+# (Aparecer apenas as colunas "Name", "Defense")
 
 poke_A = df.sort_values('Defense', ascending=False)
 print('Pokémons ordenados por "Defense" em ordem decrescente (Maiores):')
-print(poke_A.head(10))
+print(poke_A[['Name', 'Defense']].head(10))
+
 poke_B = df.sort_values('Defense', ascending=True)
 print('Pokémons ordenados por "Defense" em ordem decrescente (Menores):')
-print(poke_B.head(10))
+print(poke_B[['Name', 'Defense']].head(10))
 
 '''
 
 #C) Agrupamento e Agregação:
-
+'''
 
 #1) Agrupar os pokémons por "Type 1" e calcular a média de "Attack" para cada tipo primário.
 
@@ -61,7 +63,7 @@ poke_g2 = poke2.sort_values('HP', ascending=False)
 print(f'Soma total de "HP" para cada tipo primário (Ordenado por HP):')
 print(poke_g2)
 
-
+'''
 #D) Operações usando Numpy:
 
 #1) Calculo de desvio padrão e variância para a coluna "Attack".

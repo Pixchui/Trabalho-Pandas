@@ -4,10 +4,10 @@ import seaborn as sns
 
 df = pd.read_csv('Pokemon.csv')
 
-#1) Gráfico de barras para mostrar a distribuição dos tipos de Pokémon com legendas e cores diferentes e
+#1 & 2) Gráfico de barras para mostrar a distribuição dos tipos de Pokémon com legendas e cores diferentes e
 # Gráfico de histograma para mostrar a distribuição dos pontos totais dos Pokémon, com uma linha de densidade 
 # para indicar a forma da distribuição. (Subplot para mostrar os dois gráficos lado a lado) (BONUS)
-
+'''
 tipo = df['Type 1'].value_counts()
 colors = ['blue', 'gray', 'purple', 'green', 'red', 'darkgreen', 'yellow', 'sienna', 'orange', 'magenta', 'brown', 'navy', 'teal', 'pink', 'cyan']
 
@@ -29,7 +29,7 @@ plt.tight_layout()
 
 plt.savefig('grafico_barras_histograma.png')
 plt.show()
-
+'''
 
 #3) Gráfico de dispersão para mostrar a relação entre os pontos de ataque e defesa dos Pokémon, 
 # com cores diferentes para cada tipo.
@@ -46,5 +46,18 @@ plt.grid(alpha=0.5)
 plt.tight_layout()
 
 plt.savefig('grafico_dispersao.png')
+plt.show()
+'''
+
+#4) Gráfico de pizza para mostrar a proporção de Pokémon de cada tipo segundário. ("None" deve ser considerado um tipo segundário válido e incluído na proporção
+'''
+tipo_secundario = df['Type 2'].fillna('None').value_counts()
+colors = ['palegreen', 'purple', 'lightgray', 'orange', 'magenta', 'blue', 'pink', 'cyan', 'green', 'silver', 'sienna', 'brown'] 
+
+plt.figure(figsize=(8, 8))
+plt.pie(tipo_secundario.values, labels=tipo_secundario.index, colors=colors, autopct='%1.1f%%', startangle=0)
+plt.title('Proporção de Pokémon por Tipo Secundário')
+plt.axis('equal')
+plt.savefig('grafico_pizza.png')
 plt.show()
 '''

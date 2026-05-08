@@ -12,11 +12,11 @@ print(df.isnull().sum())
 #Valores nulos apenas na coluna "Type 2".
 #Preencher valores nulos com a palavra "None".
 
-'''
+
 df_pre = df.fillna('None')
 
 df_pre.to_csv('Pokemon.csv', index=False)
-'''
+
 
 #Decidimos preencher os valores nulos da coluna "Type 2" com a palavra "None" para indicar que 
 # esses pokémons não possuem um segundo tipo.
@@ -36,7 +36,6 @@ print(df.dtypes)
 df_l = df.drop(columns=['Generation'])
 df_l.to_csv('Pokemon.csv', index=False)
 '''
-
 
 #Verificar se há valores duplicados.
 
